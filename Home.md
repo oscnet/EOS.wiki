@@ -11,7 +11,7 @@
 
 Welcome to the EOS.IO wiki. This resource is intended as a guide for developers looking to interact directly with EOS.IO software. For a higher level explanation of EOS.IO software, please go to the main [README](https://github.com/EOSIO/eos), or the [Documentation Repo](https://github.com/EOSIO/Documentation). Suggestions and contributions are welcome.
 
-欢迎来到EOS.IO wiki。本资源旨在为希望直接与EOS.IO软件交互的开发人员提供指导。有关EOS.IO软件的更高级别解释，请查看 [README](https://github.com/EOSIO/eos)及[文档]((https://github.com/EOSIO/Documentation)。欢迎提供建议或贡献代码。
+欢迎来到EOS.IO wiki。本资源旨在为希望直接与EOS.IO软件交互的开发人员提供指导。有关EOS.IO软件的更高级别解释，请查看 [README](https://github.com/EOSIO/eos)及[文档](https://github.com/EOSIO/Documentation)。欢迎提供建议或贡献代码。
 
 
 
