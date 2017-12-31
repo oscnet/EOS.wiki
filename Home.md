@@ -14,7 +14,6 @@ Welcome to the EOS.IO wiki. This resource is intended as a guide for developers 
 欢迎来到EOS.IO wiki。本资源旨在为希望直接与EOS.IO软件交互的开发人员提供指导。有关EOS.IO软件的更高级别解释，请查看 [ README ](https://github.com/EOSIO/eos)及[ EOS 文档](https://github.com/EOSIO/Documentation)。欢迎提供建议或贡献代码。
 
 
-
 - [Glossary | 词汇表](Glossary)
 - [Public Testnet: Dawn 2.0  | 公共测试网：黎明 2.0](Testnet%3A%20Public)
   * [Overview  | 概观](Testnet%3A%20Public#overview)
@@ -43,7 +42,7 @@ Welcome to the EOS.IO wiki. This resource is intended as a guide for developers 
   * [Accounts |  帐号](Accounts%20%26%20Permissions#2-accounts)
   * [Authorities and Permissions  | 授权和权限](Accounts%20%26%20Permissions#3-authorities-and-permissions)
   * [Putting it all Together  | 把它放在一起](Accounts%20%26%20Permissions#4-putting-it-all-together)
-- [CLI Wallet  | CLI钱包](CLI%20Wallet)
+- [CLI Wallet  | CLI 钱包](CLI%20Wallet)
   * [Overview  | 概观](CLI%20Wallet#1-overview)
   * [Purpose  | 目的](CLI%20Wallet#2-purpose)
   * [How to run the Wallet  | 如何运行钱包](CLI%20Wallet#3-how-to-run-the-wallet)
@@ -73,7 +72,7 @@ Welcome to the EOS.IO wiki. This resource is intended as a guide for developers 
 
   * [Currency Contract Walkthrough  | 货币合同演练](Tutorials#2-currency-contract-walkthrough)
   * [Smart Contract "Hello World" |  智能合约最简实例](Tutorials#3-smart-contract-hello-world)
-  * [Tic-Tac-Toe  | 示例：井字棋](Tutorials#4-tic-tac-toe)
+  * [Tic-Tac-Toe  | 示例：井字棋游戏](Tutorials#4-tic-tac-toe)
 - [Testnet: Private Testnet： | 测试网络：私有测试网络](Testnet%3A%20Private)
   * [Testnet Nodes, Networks, and Topology  | 测试网络的节点，网络和拓扑](Testnet%3A%20Private#testnet-nodes-networks-and-topology)
   * [Localhost Networks  | 本地主机网络](Testnet%3A%20Private#localhost-networks)
